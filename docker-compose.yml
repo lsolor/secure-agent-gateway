@@ -1,0 +1,19 @@
+# Custom FastAPI dockerfile 
+
+# Remaining services should use official images
+
+# Postgres
+
+# Redis 
+
+# Grafana
+
+# Loki
+
+# Prometheus
+
+# Tempo
+
+# Alloy 
+
+
